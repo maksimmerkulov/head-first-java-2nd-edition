@@ -52,5 +52,6 @@
     - Page 63 — BE the compiler
     - Page 64 — Code Magnets
     - Page 65 — Pool Puzzle
+    - Page 66 — A Heap o' Trouble
 
 ![Chapter 3](images/chapter-03.png)
