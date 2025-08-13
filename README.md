@@ -107,5 +107,6 @@
 - 📂 Solutions are in folder: `com.headfirstjava.chapter07`
 - 📄 Exercises from the book:
     - Page 168–169 — Understanding Inheritance
+    - Page 191 — Overloading a method
 
 ![Chapter 7](images/chapter-07.png)
