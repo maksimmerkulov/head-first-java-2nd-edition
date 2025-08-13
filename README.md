@@ -110,5 +110,6 @@
     - Page 191 — Overloading a method
     - Page 192 — Mixed Messages
     - Page 193 — BE the Compiler
+    - Page 194 — Pool Puzzle
 
 ![Chapter 7](images/chapter-07.png)
