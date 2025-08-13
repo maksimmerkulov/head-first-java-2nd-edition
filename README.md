@@ -109,5 +109,6 @@
     - Page 168–169 — Understanding Inheritance
     - Page 191 — Overloading a method
     - Page 192 — Mixed Messages
+    - Page 193 — BE the Compiler
 
 ![Chapter 7](images/chapter-07.png)
