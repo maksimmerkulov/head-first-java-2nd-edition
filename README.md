@@ -99,3 +99,13 @@
     - Page 161 — Code Magnets
 
 ![Chapter 6](images/chapter-06.png)
+
+---
+
+## 📘 Chapter 7. Inheritance and Polymorphism: Better Living in Objectville
+
+- 📂 Solutions are in folder: `com.headfirstjava.chapter07`
+- 📄 Exercises from the book:
+    - Page 168–169 — Understanding Inheritance
+
+![Chapter 7](images/chapter-07.png)
