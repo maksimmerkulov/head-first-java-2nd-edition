@@ -108,5 +108,6 @@
 - 📄 Exercises from the book:
     - Page 168–169 — Understanding Inheritance
     - Page 191 — Overloading a method
+    - Page 192 — Mixed Messages
 
 ![Chapter 7](images/chapter-07.png)
