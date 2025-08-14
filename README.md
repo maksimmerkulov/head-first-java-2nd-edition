@@ -125,5 +125,6 @@
     - Page 207 — Uh-oh, now we need to keep Cats, too
     - Page 209 — So what's in this ultra-super-megaclass Object?
     - Page 212 — When a Dog won't act like a Dog
+    - Page 225 — Making and Implementing the Pet interface
 
 ![Chapter 8](images/chapter-08.png)
