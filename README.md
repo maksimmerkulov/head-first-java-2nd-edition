@@ -122,5 +122,6 @@
 - 📄 Exercises from the book:
     - Page 201 — The compiler won't let you instantiate an abstract class
     - Page 206 — Polymorphism in action
+    - Page 207 — Uh-oh, now we need to keep Cats, too
 
 ![Chapter 8](images/chapter-08.png)
