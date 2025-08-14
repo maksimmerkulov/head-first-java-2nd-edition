@@ -113,3 +113,13 @@
     - Page 194 — Pool Puzzle
 
 ![Chapter 7](images/chapter-07.png)
+
+---
+
+## 📘 Chapter 8. Interfaces and Abstract Classes: Serious Polymorphism
+
+- 📂 Solutions are in folder: `com.headfirstjava.chapter08`
+- 📄 Exercises from the book:
+    - Page 201 — The compiler won't let you instantiate an abstract class
+
+![Chapter 8](images/chapter-08.png)
