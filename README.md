@@ -126,5 +126,6 @@
     - Page 209 — So what's in this ultra-super-megaclass Object?
     - Page 212 — When a Dog won't act like a Dog
     - Page 225 — Making and Implementing the Pet interface
+    - Page 228 — Invoking the superclass version of a method
 
 ![Chapter 8](images/chapter-08.png)
