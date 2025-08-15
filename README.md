@@ -151,5 +151,6 @@
     - Page 258 — Now we know how an object is born, but how long does an object live?
     - Page 260–263 — What about reference variables?
     - Page 266 — BE the Garbage Collector
+    - Page 267 — Popular Objects
 
 ![Chapter 9](images/chapter-09.png)
