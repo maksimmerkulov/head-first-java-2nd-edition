@@ -149,5 +149,6 @@
     - Page 256 — Invoking one overloaded constructor from another
     - Page 257 — Sharpen your pencil
     - Page 258 — Now we know how an object is born, but how long does an object live?
+    - Page 260–263 — What about reference variables?
 
 ![Chapter 9](images/chapter-09.png)
