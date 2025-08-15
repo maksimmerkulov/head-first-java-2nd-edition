@@ -142,5 +142,6 @@
     - Page 244 — Using the constructor to initialize important Duck state
     - Page 245 — Make it easy to make a Duck
     - Page 246–247 — Doesn't the compiler always make a no-arg constructor for you?
+    - Page 248 — Sharpen your pencil
 
 ![Chapter 9](images/chapter-09.png)
