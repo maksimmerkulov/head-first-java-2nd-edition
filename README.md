@@ -145,5 +145,6 @@
     - Page 248 — Sharpen your pencil
     - Page 252 — Making a Hippo means making the Animal and Object parts too...
     - Page 253 — How do you invoke a superclass constructor?
+    - Page 255 — Superclass constructors with arguments
 
 ![Chapter 9](images/chapter-09.png)
