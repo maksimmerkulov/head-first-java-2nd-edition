@@ -152,5 +152,6 @@
     - Page 260–263 — What about reference variables?
     - Page 266 — BE the Garbage Collector
     - Page 267 — Popular Objects
+    - Page 268–269 — Five-Minute Mystery
 
 ![Chapter 9](images/chapter-09.png)
