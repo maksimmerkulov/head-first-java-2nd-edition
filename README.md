@@ -147,5 +147,6 @@
     - Page 253 — How do you invoke a superclass constructor?
     - Page 255 — Superclass constructors with arguments
     - Page 256 — Invoking one overloaded constructor from another
+    - Page 257 — Sharpen your pencil
 
 ![Chapter 9](images/chapter-09.png)
